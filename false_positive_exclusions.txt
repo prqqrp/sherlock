@@ -1,8 +1,11 @@
 APClips
 Airliners
+Anilist
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
+Blogger
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -10,6 +13,7 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+Gumroad
 HackerNews
 Hashnode
 Hubski
@@ -17,7 +21,6 @@ Instapaper
 LinkedIn
 Linktree
 LushStories
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -30,6 +33,7 @@ Scribd
 SlideShare
 Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -38,11 +42,9 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
