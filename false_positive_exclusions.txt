@@ -1,11 +1,7 @@
-APClips
 Airliners
-Anilist
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-Blogger
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -13,7 +9,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-Gumroad
 HackerNews
 Hashnode
 Hubski
@@ -21,6 +16,7 @@ Instapaper
 LinkedIn
 Linktree
 LushStories
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
