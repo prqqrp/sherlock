@@ -1,4 +1,5 @@
 Airliners
+AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
@@ -15,7 +16,6 @@ Hubski
 Instapaper
 LinkedIn
 Linktree
-LushStories
 Minecraft
 ObservableHQ
 Odysee
@@ -38,6 +38,7 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
