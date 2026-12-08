@@ -4,7 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Blogger
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -17,8 +17,6 @@ Hubski
 Instapaper
 LinkedIn
 Linktree
-LushStories
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -34,8 +32,6 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -47,4 +43,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
