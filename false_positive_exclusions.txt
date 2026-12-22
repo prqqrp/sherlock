@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -11,6 +12,7 @@ Cracked Forum
 DeviantArt
 Discord.bio
 GaiaOnline
+GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
@@ -19,11 +21,9 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -32,12 +32,9 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
-Velog
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -49,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
