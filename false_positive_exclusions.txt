@@ -9,11 +9,12 @@ Codecademy
 Codolio
 Cracked Forum
 DMOJ
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+GitHub
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -21,7 +22,6 @@ LinkedIn
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -33,6 +33,7 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
