@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -5,16 +6,15 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 Cracked Forum
 DMOJ
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitHub
+Gravatar
 Hashnode
-Houzz
 Hubski
 Instapaper
 Kongregate
@@ -49,3 +49,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
